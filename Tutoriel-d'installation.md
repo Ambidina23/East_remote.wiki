@@ -1,4 +1,4 @@
-**Préréquis** : Assurez vous d’avoir ces éléments sur le poste hôte
+**Prérequis** : Assurez vous d’avoir ces éléments sur le poste hôte
 
 Windows
 - Visual Studio 2013 (Express fonctionne)
