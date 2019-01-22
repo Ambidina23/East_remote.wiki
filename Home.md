@@ -3,7 +3,7 @@
 
 Réalisé par Moussa Ambidina, Sema Sunner, Thomas Petrucci et Jennifer Testu
 
-Le projet East Remote est composé d’un serveur (ordinateur) et d’un client (appareil mobile). A la manière d’une télécommande, l’application Web du client permet de contrôler à distance une présentation EAST hébergée sur le serveur avec Node.js et aux Websockets. 
+Le projet East Remote est composé d’un serveur (ordinateur) et d’un client (appareil mobile). A la manière d’une télécommande, l’application Web du client permet de contrôler à distance une présentation EAST hébergée sur le serveur avec Node.js via Websockets. 
 
 ### Les actions disponibles 
 
