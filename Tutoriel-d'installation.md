@@ -9,9 +9,8 @@ Mac
 
 Linux
 - Python (v2.7 recommandé, v3.x.x n’est pas supporté).
-- make.
-- A C/C++ compiler like GCC.
-- libxtst-dev and libpng++-dev (`sudo apt-get install libxtst-dev libpng++-dev`).
+- Un compilateur C/C++ comme GCC.
+- libxtst-dev et libpng++-dev (`sudo apt-get install libxtst-dev libpng++-dev`).
 
 Pour tout OS
 - Installation de node-gyp : `npm install -g node-gyp` `node-gyp rebuild`
