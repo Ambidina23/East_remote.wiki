@@ -1,7 +1,7 @@
 **Préréquis** : Assurez vous d’avoir ces éléments sur le poste hôte
 
 Windows
-- Visual Studio 2013 (Express works fine)
+- Visual Studio 2013 (Express fonctionne)
 - Python (v2.7.3 recommandé, v3.x.x n’est pas supporté).
 
 Mac
