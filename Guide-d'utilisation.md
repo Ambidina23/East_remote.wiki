@@ -11,7 +11,7 @@ Après validation, vous êtes automatiquement redirigé vers la présentation qu
 
 Dans la barre de votre navigateur, rentrez l'IP du poste hôte ainsi que le port 8080 (exemple : 192.168.1.62:8080). La page suivante s'affiche : 
 
-![](https://www.casimages.com/i/190122022841738904.png.html)
+![Blabla](https://www.casimages.com/i/190122022841738904.png.html)
 
 Un mot de passe vous est demandé. Il correspond à celui que vous avez défini auparavant sur le poste hôte. Si le mot de passe est correct, vous aurez accès à l'interface de la télécommande.
 
