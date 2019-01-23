@@ -13,13 +13,19 @@ Linux
 - libxtst-dev et libpng++-dev (`sudo apt-get install libxtst-dev libpng++-dev`).
 
 Pour tout OS
-- Installation de node-gyp : `npm install -g node-gyp` `node-gyp rebuild`
+- Installation de node-gyp : 
+<br> `npm install -g node-gyp` 
+<br> `node-gyp rebuild`
 <br>
 
 **Étape 1** : Installation du serveur Node.js  et les modules nécessaires
 - Télécharger et installer la dernière version de node.js 
 - Ouvrir une invite de commande
-- Écrire les commandes suivantes : `npm install express` `npm install stocket.io` `npm install multer` `npm install robotjs` 
+- Écrire les commandes suivantes : 
+<br> `npm install express` 
+<br> `npm install socket.io` 
+<br> `npm install multer` 
+<br> `npm install robotjs` 
 
 **Étape 2** : Lancement de East Remote sur ordinateur
 - Ouvrir une invite de commande et rentrer dans le répertoire du projet  ..\East_remote
