@@ -27,6 +27,8 @@ Un mot de passe vous est demandé. Il correspond à celui que vous avez défini 
 6. Zoomer la présentation
 7. Actionner le prochain événement
 
+> NB : Si la présentation ne réagit pas lors de l'utilisation du 7, mettez votre curseur sur la présentation.
+
 En bas, un bouton vous permet de basculer sur le "mode souris". 
 
 ![](https://nsa40.casimages.com/img/2019/02/04/mini_190204101005124385.png)
