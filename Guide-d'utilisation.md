@@ -6,7 +6,7 @@ Après avoir rentré l'URL `localhost:8080` dans votre navigateur, la page ci-de
  
 On vous demande de sélectionner la présentation que vous désirez contrôler puis on vous demande de définir un mot de passe qui sera à rentrer sur l'interface de la télécommande. 
 
-Après validation, vous êtes automatiquement redirigé vers la présentation que vous avez chargé. 
+Après validation, vous êtes automatiquement redirigé vers la présentation que vous avez choisi. 
 
 > Attention : Les présentations listées sur la page sont celles disponibles dans le dossier `/presentations`. Il faut donc au préalable y placer votre présentation sous le format .html ainsi que ses ressources nécessaires, le tout dans un dossier propre. 
 
