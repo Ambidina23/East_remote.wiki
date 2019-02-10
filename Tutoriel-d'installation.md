@@ -23,8 +23,7 @@ Pour tout OS
 - Ouvrir une invite de commande
 - Écrire les commandes suivantes : 
 <br> `npm install express` 
-<br> `npm install socket.io` 
-<br> `npm install multer` 
+<br> `npm install socket.io`  
 <br> `npm install robotjs` 
 
 **Étape 2** : Lancement de East Remote sur ordinateur
