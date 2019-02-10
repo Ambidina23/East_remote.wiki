@@ -2,7 +2,7 @@
 
 Après avoir rentré l'URL `localhost:8080` dans votre navigateur, la page ci-dessous s'affiche :
 
-![](https://nsa40.casimages.com/img/2019/01/22/190122025237510414.png)
+![](https://nsa40.casimages.com/img/2019/02/10/190210035813528467.png)
  
 Le premier champ permet de sélectionner la présentation au format .html que vous désirez contrôler. Dans le second champ, on vous demande de définir un mot de passe qui sera à rentrer sur l'interface de la télécommande. 
 
@@ -31,6 +31,6 @@ Un mot de passe vous est demandé. Il correspond à celui que vous avez défini 
 
 En bas, un bouton vous permet de basculer sur le "mode souris". 
 
-![](https://nsa40.casimages.com/img/2019/02/04/mini_190204101005124385.png)
+![](https://nsa40.casimages.com/img/2019/02/10/mini_190210035641648496.png)
 
 En passant votre doigt dans la zone, le curseur du poste hôte se déplace.
