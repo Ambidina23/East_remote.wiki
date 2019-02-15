@@ -15,5 +15,7 @@ Le projet East Remote est composé d’un serveur (ordinateur) et d’un client 
 - fin de la présentation
 - zoom
 - dézoom
+- plein écran
+- cacher/montrer les boutons en bas de la présentation
 - clic gauche pour lancer l'événement suivant
 - mouvement du curseur
