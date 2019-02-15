@@ -15,24 +15,26 @@ Après validation, vous êtes automatiquement redirigé vers la présentation qu
 
 Dans la barre de votre navigateur, rentrez l'IP du poste hôte ainsi que le port 8080 (exemple : `192.168.1.62:8080`). La page ci-dessous s'affiche : 
 
-![](https://nsa40.casimages.com/img/2019/02/04/mini_190204100714817257.png)
+![](https://nsa40.casimages.com/img/2019/02/15/mini_190215061413303291.png)
 
 Un mot de passe vous est demandé. Il correspond à celui que vous avez défini auparavant sur le poste hôte. Si le mot de passe est correct, vous aurez accès à l'interface de la télécommande. Il est composé de 2 modes. Le premier qui s'affiche est le "mode boutons" qui se présente ainsi :
 
-![](https://nsa40.casimages.com/img/2019/02/04/mini_190204100848725298.png)
+![](https://nsa40.casimages.com/img/2019/02/15/mini_190215062337405687.png)
 
 1. Aller au début de la présentation
 2. Aller à la fin de la présentation
 3. Passer à la diapositive précédente
 4. Passer à la diapositive suivante
-5. Dézoomer la présentation
-6. Zoomer la présentation
-7. Actionner le prochain événement
+5. Actionner le prochain événement
+6. Cacher/montrer les boutons en bas de la présentation
+7. Afficher la présentation en plein écran 
+8. Dézoomer la présentation
+9. Zoomer la présentation 
 
-> NB : Si la présentation ne réagit pas lors de l'utilisation du 7, mettez votre curseur sur la présentation.
+> NB : Si la présentation ne réagit pas lors de l'utilisation du 5, mettez votre curseur sur la présentation.
 
 En bas, un bouton vous permet de basculer sur le "mode souris". 
 
-![](https://nsa40.casimages.com/img/2019/02/10/mini_190210035641648496.png)
+![](https://nsa40.casimages.com/img/2019/02/15/mini_190215061516491338.png)
 
 En passant votre doigt dans la zone, le curseur du poste hôte se déplace.
